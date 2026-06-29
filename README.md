@@ -31,10 +31,10 @@ so the same `CMakeLists.txt` works unmodified on Windows and Linux.
 
 ```bash
 sudo apt install clang cmake ninja-build libglfw3-dev   # Debian/Ubuntu
-# or: sudo pacman -S clang cmake ninja glfw              # Arch
+or: sudo pacman -S clang cmake ninja glfw              # Arch
 
 cmake --preset linux-clang
-cmake --build --preset linux-clang
+cmake --build build/linux-clang
 ./build/linux-clang/PrismLib
 ```
 
