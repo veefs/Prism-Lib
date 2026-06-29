@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/cmake_install.cmake",
+		"C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-build/cmake_install.cmake",
+		"C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-build/glm/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

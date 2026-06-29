@@ -1,0 +1,21 @@
+# ninja log v7
+1	59	8044111402285368	glm-populate-prefix/src/glm-populate-stamp/glm-populate-mkdir	25bfd158783404d3
+1	59	8044111402285368	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-mkdir	25bfd158783404d3
+60	6566	8044111467343802	glm-populate-prefix/src/glm-populate-stamp/glm-populate-download	88f76d1f706f415a
+60	6566	8044111467343802	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-download	88f76d1f706f415a
+6566	6678	8044111467401945	glm-populate-prefix/src/glm-populate-stamp/glm-populate-update	90dd50865573ecdd
+6566	6678	8044111467401945	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-update	90dd50865573ecdd
+6678	6737	8044111469045111	glm-populate-prefix/src/glm-populate-stamp/glm-populate-patch	23489df2c4dcc8e0
+6678	6737	8044111469045111	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-patch	23489df2c4dcc8e0
+6737	6801	8044111469686469	glm-populate-prefix/src/glm-populate-stamp/glm-populate-configure	596fc8ddfc9e54c7
+6737	6801	8044111469686469	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-configure	596fc8ddfc9e54c7
+6801	6883	8044111470504409	glm-populate-prefix/src/glm-populate-stamp/glm-populate-build	2f75bab8472a2756
+6801	6883	8044111470504409	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-build	2f75bab8472a2756
+6883	6953	8044111471214625	glm-populate-prefix/src/glm-populate-stamp/glm-populate-install	3f8a4d9de455e694
+6883	6953	8044111471214625	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-install	3f8a4d9de455e694
+6953	7026	8044111471934200	glm-populate-prefix/src/glm-populate-stamp/glm-populate-test	c9317d4daed3b0ed
+6953	7026	8044111471934200	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-test	c9317d4daed3b0ed
+7026	7128	8044111472958196	CMakeFiles/glm-populate-complete	7bccb28f3494f875
+7026	7128	8044111472958196	glm-populate-prefix/src/glm-populate-stamp/glm-populate-done	7bccb28f3494f875
+7026	7128	8044111472958196	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/CMakeFiles/glm-populate-complete	7bccb28f3494f875
+7026	7128	8044111472958196	C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-done	7bccb28f3494f875

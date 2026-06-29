@@ -1,0 +1,9 @@
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/CMakeFiles/glad.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/CMakeFiles/PrismLib.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/CMakeFiles/edit_cache.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/CMakeFiles/rebuild_cache.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-build/CMakeFiles/edit_cache.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-build/CMakeFiles/rebuild_cache.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-build/glm/CMakeFiles/glm.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-build/glm/CMakeFiles/edit_cache.dir
+C:/Users/cenor/Desktop/Prism-Lib/build/windows-clang64/_deps/glm-build/glm/CMakeFiles/rebuild_cache.dir
