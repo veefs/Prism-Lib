@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/ddl/Prism-Lib/build/linux-clang/_deps/glm-subbuild/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

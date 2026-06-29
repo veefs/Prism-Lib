@@ -1,0 +1,11 @@
+# ninja log v7
+1	33	1782710430850728755	CMakeFiles/PrismLib.dir/src/main.cpp.o	7faf9c7fbc242a9
+1	101	1782710430849470936	CMakeFiles/glad.dir/vendor/glad/src/gl.c.o	42ffb2a98d88080b
+101	126	1782710430949470931	libglad.a	fb05483fc44e4bde
+1	1727	1782710430850562579	_deps/glm-build/glm/CMakeFiles/glm.dir/detail/glm.cpp.o	73d3f99b99f18716
+1728	1778	1782710432577268922	_deps/glm-build/glm/libglm.a	53b3c2746492b63a
+1778	1817	1782710432626470840	PrismLib	42fcb845ac92a225
+1	27	1782710443685884154	CMakeFiles/PrismLib.dir/src/main.cpp.o	7faf9c7fbc242a9
+1	99	1782710443684470238	CMakeFiles/glad.dir/vendor/glad/src/gl.c.o	42ffb2a98d88080b
+99	124	1782710443782470232	libglad.a	fb05483fc44e4bde
+125	164	1782710443808470231	PrismLib	42fcb845ac92a225

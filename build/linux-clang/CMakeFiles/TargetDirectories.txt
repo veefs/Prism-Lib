@@ -1,0 +1,9 @@
+/home/ddl/Prism-Lib/build/linux-clang/CMakeFiles/glad.dir
+/home/ddl/Prism-Lib/build/linux-clang/CMakeFiles/PrismLib.dir
+/home/ddl/Prism-Lib/build/linux-clang/CMakeFiles/edit_cache.dir
+/home/ddl/Prism-Lib/build/linux-clang/CMakeFiles/rebuild_cache.dir
+/home/ddl/Prism-Lib/build/linux-clang/_deps/glm-build/CMakeFiles/edit_cache.dir
+/home/ddl/Prism-Lib/build/linux-clang/_deps/glm-build/CMakeFiles/rebuild_cache.dir
+/home/ddl/Prism-Lib/build/linux-clang/_deps/glm-build/glm/CMakeFiles/glm.dir
+/home/ddl/Prism-Lib/build/linux-clang/_deps/glm-build/glm/CMakeFiles/edit_cache.dir
+/home/ddl/Prism-Lib/build/linux-clang/_deps/glm-build/glm/CMakeFiles/rebuild_cache.dir
